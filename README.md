@@ -2,6 +2,15 @@
 
 基于 PySide6 的 Windows 桌面 C++ 学习程序，融合 **AVG 视觉小说 + 代码编辑器 + 编译器**。面向零基础新手，边读讲解、边敲代码、边运行，循序渐进掌握 C++ 基础。
 
+## 下载
+
+👉 **[下载最新版本](../../releases/latest)**
+
+- **EssentialCppLearner-Portable.zip** — 绿色便携版，解压双击即用
+- **EssentialCppLearner-Setup.exe** — 安装版，带向导
+
+系统要求：Windows 10/11 64 位，无需安装编译器或 Python。
+
 ## 特色
 
 - **AVG 对话式教学** — 打字机效果、角色立绘、多段对话队列，像玩视觉小说一样学 C++
