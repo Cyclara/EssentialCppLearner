@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "注意哦，定义模板的时候，如果要跑到外面去写函数的实现，那语法可是相当啰嗦的，每次都得带好两件套：头上的 template <typename T>，和前面的 ClassName<T>::。"},
+    {"speaker": "Lina", "expression": "happy", "text": "对了，你知道吗？如果你只写了模板，但整个程序都没用它，编译器看都不会多看这堆代码一眼！只有你去实例化它，它才会真正在内存里把对应类型的代码'织'出来。"}
+  ]
+}

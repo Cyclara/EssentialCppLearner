@@ -1,0 +1,29 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "这一节开始接触运算符了！加减乘除你肯定熟，但有两个坑得注意——"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "第一个坑：整数除法会直接砍掉小数部分！10 / 3 的结果是 3，不是 3.33。想要精确结果？至少一个数用 double。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "第二个坑：== 是比较，= 是赋值。写 if (x = 5) 不是在问'x等于5吗'，而是在说'把5塞给x'！这堪称 C++ 新手第一大陷阱~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "++ 和 -- 是加减 1 的快捷方式，很省事。还有 +=、-= 这些复合赋值，C++ 程序员几乎天天在用。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "右边的代码是一个迷你计算器，试试运行吧！输入两个数字，它会帮你算加减乘除和余数~"
+    }
+  ]
+}

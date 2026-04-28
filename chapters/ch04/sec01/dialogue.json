@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "happy", "text": "第四章是重头戏！从现在起你要学习 C++ 最核心的概念——Class。它让你把数据和操作打包在一起，就像设计一个"产品模具"！"},
+    {"speaker": "Lina", "expression": "neutral", "text": "记住两个关键词：public 是对外的窗口，private 是内部的保险箱。好的 class 设计应该把数据藏在 private 里，只暴露必要的操作接口。"},
+    {"speaker": "Lina", "expression": "happy", "text": "这种"藏数据、露接口"的思想叫封装。就像银行不让你直接改余额，只能通过存取款操作——安全又可控！试试右边的代码吧~"}
+  ]
+}

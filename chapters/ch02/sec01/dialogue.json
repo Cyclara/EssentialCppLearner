@@ -1,0 +1,24 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "第二章开始啦！从这一章起，我们要学"函数"——把代码打包成可以反复使用的工具箱~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "函数就四个部分：返回类型、名字、参数列表、函数体。记住这四件套就行。哦，别忘了先声明后使用！"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "写函数的时候一定要想：如果有人传了个奇怪的值进来怎么办？比如求阶乘传了负数？好的函数要有防御意识~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "右边的代码是一个斐波那契数列计算器，输入一个位置，它就算出那个位置的数！试试看~"
+    }
+  ]
+}

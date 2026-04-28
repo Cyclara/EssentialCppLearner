@@ -1,0 +1,284 @@
+{
+  "chapter": "第3章 泛型编程风格",
+  "exercises": [
+    {
+      "section": "3.1",
+      "type": "choice",
+      "question": "有一个 int 数组 int arr[] = {10, 20, 30, 40};，定义 int *p = arr; 后，*(p + 2) 的值是多少？",
+      "options": ["A. 20", "B. 30", "C. 40", "D. 未知（未定义行为）"],
+      "answer": "B",
+      "explanation": "p 指向数组首元素 arr[0]（值为10），p + 2 向后移动两个 int 的距离，指向 arr[2]，解引用得到 30。指针算术运算中，加 N 实际偏移 N × sizeof(元素类型) 个字节。"
+    },
+    {
+      "section": "3.1",
+      "type": "choice",
+      "question": "下面哪个表达式可以用来遍历数组 int arr[5]; 并判断是否已经到达数组末尾？",
+      "options": [
+        "A. while (p < &arr[5])",
+        "B. while (p <= &arr[4])",
+        "C. while (p != arr + 5)",
+        "D. 以上都可以"
+      ],
+      "answer": "D",
+      "explanation": "arr + 5 指向数组最后一个元素之后的位置（past-the-end），C++ 标准允许取这个地址用于比较。三种写法本质上等价，都是让指针从 arr 走到 arr+5。"
+    },
+    {
+      "section": "3.1",
+      "type": "fill",
+      "question": "已知 int arr[5];，表达式 arr + 3 的类型是 ____，它指向 arr[____]。",
+      "answer": "int*, 3",
+      "explanation": "数组名在表达式中退化为指向首元素的指针，arr + 3 是 int* 类型，指向索引为 3 的元素。"
+    },
+    {
+      "section": "3.2",
+      "type": "choice",
+      "question": "下列哪种说法正确描述了 vector 的 iterator？",
+      "options": [
+        "A. iterator 和普通指针完全无关",
+        "B. vector<int>::iterator 的行为类似一个指向 int 的指针，支持 ++、*、+ 等操作",
+        "C. iterator 只能用 begin() 获取，不能用 end()",
+        "D. iterator 不能用于遍历容器元素"
+      ],
+      "answer": "B",
+      "explanation": "vector 的迭代器本质上是对指针的封装，支持指针算术运算（++, *, + 等），使得遍历容器的写法与数组指针遍历非常相似。"
+    },
+    {
+      "section": "3.2",
+      "type": "fill",
+      "question": "容器的 ____ 函数返回指向第一个元素的 iterator，____ 函数返回指向最后一个元素之后位置的 iterator。",
+      "answer": "begin(), end()",
+      "explanation": "begin() 指向第一个元素，end() 指向最后一个元素的下一个位置（past-the-end），这是 C++ 容器的标准遍历区间：[begin, end)。"
+    },
+    {
+      "section": "3.3",
+      "type": "choice",
+      "question": "所有 STL 容器都提供的共通操作中，用于判断容器是否为空的函数是：",
+      "options": ["A. size() == 0", "B. empty()", "C. clear()", "D. 以上都是"],
+      "answer": "D",
+      "explanation": "empty() 是专用于判空的成员函数（通常比 size()==0 效率更高），但 size()==0 和 clear()（清空后 size 为 0）也能判断/达成空状态。不过最直接判空的是 empty()。"
+    },
+    {
+      "section": "3.3",
+      "type": "fill",
+      "question": "所有 STL 容器都支持用 ____ 运算符判断两个容器是否相等（元素一一对应）。",
+      "answer": "==",
+      "explanation": "== 运算符会逐元素比较两个容器，只有元素个数相同且对应位置元素都相等时才返回 true。"
+    },
+    {
+      "section": "3.4",
+      "type": "choice",
+      "question": "如果需要频繁在序列中间插入和删除元素，应该优先选择哪种顺序容器？",
+      "options": ["A. vector", "B. list", "C. deque", "D. array"],
+      "answer": "B",
+      "explanation": "list 底层是双向链表，在任意位置插入/删除元素只涉及指针调整，时间复杂度为 O(1)。vector 在中间插入/删除需要移动大量元素，效率低。"
+    },
+    {
+      "section": "3.4",
+      "type": "choice",
+      "question": "下面哪种方式可以创建一个包含 10 个值为 0 的 int 的 vector？",
+      "options": [
+        "A. vector<int> vec(10, 0);",
+        "B. vector<int> vec(10);",
+        "C. vector<int> vec = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0};",
+        "D. 以上都可以"
+      ],
+      "answer": "D",
+      "explanation": "A 是标准写法（10个0），B 会值初始化 10 个 int 为 0（效果相同），C 用初始化列表也能达到目的。三种方式都正确。"
+    },
+    {
+      "section": "3.4",
+      "type": "fill",
+      "question": "vector 在尾部添加元素用 ____，list 在头部添加元素用 ____。",
+      "answer": "push_back(), push_front()",
+      "explanation": "vector 支持 push_back（尾部 O(1)），不支持 push_front（头部插入需要移动所有元素）。list 则同时支持 push_back 和 push_front。"
+    },
+    {
+      "section": "3.5",
+      "type": "choice",
+      "question": "使用泛型算法 find() 在 vector<int> vec 中查找值为 5 的元素，正确的用法是：",
+      "options": [
+        "A. find(vec.begin(), vec.end(), 5);",
+        "B. vec.find(5);",
+        "C. find(5, vec.begin(), vec.end());",
+        "D. find(vec, 5);"
+      ],
+      "answer": "A",
+      "explanation": "find() 是泛型算法，接受两个迭代器指定范围和一个待查找值，返回指向第一个匹配元素的迭代器。格式为 find(begin, end, value)。"
+    },
+    {
+      "section": "3.5",
+      "type": "choice",
+      "question": "泛型算法 sort() 对容器元素进行排序时，默认使用什么排序规则？",
+      "options": [
+        "A. 从大到小（降序）",
+        "B. 从小到大（升序）",
+        "C. 随机排序",
+        "D. 按插入顺序排序"
+      ],
+      "answer": "B",
+      "explanation": "sort() 默认使用 operator< 进行比较，按升序（从小到大）排列元素。如果想降序，可以传入 greater<int>() 作为第三个参数。"
+    },
+    {
+      "section": "3.5",
+      "type": "fill",
+      "question": "泛型算法 find() 在找不到目标值时会返回 ____。",
+      "answer": "end()",
+      "explanation": "find() 返回一个迭代器，如果未找到则返回传入的第二个参数（即 end 迭代器），表示已超出范围。通常用 if (it != vec.end()) 判断是否找到。"
+    },
+    {
+      "section": "3.6",
+      "type": "choice",
+      "question": "设计一个泛型算法时，为了让函数能同时处理 vector<int> 和 list<double>，应该使用什么机制？",
+      "options": [
+        "A. 函数重载",
+        "B. 函数模板",
+        "C. 宏定义",
+        "D. 虚函数"
+      ],
+      "answer": "B",
+      "explanation": "函数模板（template <typename Iterator>）能接受不同类型的迭代器，从而让同一个算法适用于 vector、list 等多种容器，这就是泛型设计的核心思想。"
+    },
+    {
+      "section": "3.6",
+      "type": "choice",
+      "question": "设计一个泛型查找算法时，通常将容器的什么作为模板参数？",
+      "options": [
+        "A. 容器类型本身",
+        "B. 元素类型",
+        "C. 迭代器类型",
+        "D. 元素个数"
+      ],
+      "answer": "C",
+      "explanation": "泛型算法通过迭代器来操作容器，不需要知道具体容器类型。将迭代器类型作为模板参数，算法就能独立于具体容器工作，提高代码复用性。"
+    },
+    {
+      "section": "3.6",
+      "type": "fill",
+      "question": "C++ 中，用 template 定义的函数称为____，它可以在编译时根据实际参数类型生成具体函数。",
+      "answer": "函数模板",
+      "explanation": "函数模板不是真正的函数，而是一个蓝图。编译器根据调用时传入的参数类型推导模板参数，生成对应的具体函数。"
+    },
+    {
+      "section": "3.7",
+      "type": "choice",
+      "question": "关于 std::map，下列说法正确的是：",
+      "options": [
+        "A. map 中的键值对是按插入顺序存储的",
+        "B. map 中的键是唯一的，每个键对应一个值",
+        "C. map 不支持用 [] 运算符访问元素",
+        "D. map 的键可以重复"
+      ],
+      "answer": "B",
+      "explanation": "map 是关联容器，每个键唯一对应一个值。它按键的大小自动排序（默认升序），而不是按插入顺序。[] 运算符可以按键访问或插入元素。"
+    },
+    {
+      "section": "3.7",
+      "type": "choice",
+      "question": "对于 map<string, int> scores;，使用 scores[\"Alice\"] = 90; 时，如果 \"Alice\" 键不存在会怎样？",
+      "options": [
+        "A. 编译错误",
+        "B. 运行时崩溃",
+        "C. 自动创建一个键为 \"Alice\"、值为 90 的新元素",
+        "D. 语句被忽略"
+      ],
+      "answer": "C",
+      "explanation": "map 的 [] 运算符在键不存在时会自动创建一个新元素（值先进行值初始化，然后赋新值），然后赋值为 90。这是 map 的便捷特性。"
+    },
+    {
+      "section": "3.7",
+      "type": "fill",
+      "question": "要遍历 map，需要用 map<K, V>::iterator，其中迭代器指向的元素类型是 ____。",
+      "answer": "pair<const K, V>",
+      "explanation": "map 的每个元素实际存储为 pair，first 是键（const 不可修改），second 是值。访问时用 it->first 获取键，it->second 获取值。"
+    },
+    {
+      "section": "3.8",
+      "type": "choice",
+      "question": "关于 std::set，下列说法正确的是：",
+      "options": [
+        "A. set 可以存储重复元素",
+        "B. set 中的元素自动排序且唯一",
+        "C. set 的元素可以通过 [] 运算符访问",
+        "D. set 和 unordered_set 完全一样"
+      ],
+      "answer": "B",
+      "explanation": "set 是集合容器，元素自动按升序排列且不允许重复。它不支持 [] 运算符（不是随机访问容器）。unordered_set 则无序存储。"
+    },
+    {
+      "section": "3.8",
+      "type": "choice",
+      "question": "向 set<int> s 依次插入 5、3、5、1 四个值后，s 中最后有几个元素？",
+      "options": ["A. 4", "B. 3", "C. 2", "D. 1"],
+      "answer": "B",
+      "explanation": "set 不允许重复元素，所以第二个 5 不会被插入。最终 s 中的元素为 {1, 3, 5}，共 3 个，且自动升序排列。"
+    },
+    {
+      "section": "3.8",
+      "type": "fill",
+      "question": "set 的 insert 函数返回一个 pair，其中 first 是____，second 是____。",
+      "answer": "迭代器, bool（表示是否成功插入）",
+      "explanation": "insert 返回 pair<iterator, bool>，如果元素已存在则 second 为 false，迭代器指向已有元素；如果成功插入则 second 为 true，迭代器指向新插入的元素。"
+    },
+    {
+      "section": "3.9",
+      "type": "choice",
+      "question": "使用 copy() 算法将 vector 的所有元素拷贝到 list 中时，如果目标 list 为空，应该使用哪种插入器？",
+      "options": [
+        "A. back_inserter",
+        "B. front_inserter",
+        "C. ostream_iterator",
+        "D. 直接传 list.begin()"
+      ],
+      "answer": "A",
+      "explanation": "空的 list 调用 begin() 得到的是 end()，直接拷贝会越界。back_inserter 会在每次拷贝时自动调用 push_back 插入新元素，安全且方便。"
+    },
+    {
+      "section": "3.9",
+      "type": "choice",
+      "question": "front_inserter 插入新元素时，会调用容器的哪个成员函数？",
+      "options": ["A. push_back()", "B. push_front()", "C. insert()", "D. emplace()"],
+      "answer": "B",
+      "explanation": "front_inserter 在每次赋值时调用 push_front()，将元素插入到容器最前面。因此如果源容器是 {1,2,3}，拷贝到目标后会被反转为 {3,2,1}。"
+    },
+    {
+      "section": "3.9",
+      "type": "fill",
+      "question": "inserter(c, it) 在每次赋值时会调用容器的 ____ 函数，在迭代器 it 指向的位置____新元素。",
+      "answer": "insert, 插入",
+      "explanation": "inserter 适配器在赋值时调用 c.insert(it, value)，在指定位置插入元素，不会覆盖原有元素。"
+    },
+    {
+      "section": "3.10",
+      "type": "choice",
+      "question": "从标准输入读取整数到 vector<int> 中，使用 istream_iterator 的正确写法是：",
+      "options": [
+        "A. copy(istream_iterator<int>(cin), istream_iterator<int>(), back_inserter(vec));",
+        "B. cin >> vec;",
+        "C. vec.read(cin);",
+        "D. istream_iterator<int>(cin, vec);"
+      ],
+      "answer": "A",
+      "explanation": "istream_iterator<int>(cin) 创建关联到 cin 的输入迭代器，istream_iterator<int>() 是默认构造的结束标记（EOF），配合 copy 和 back_inserter 将读取的整数逐个存入 vector。"
+    },
+    {
+      "section": "3.10",
+      "type": "choice",
+      "question": "要将 vector<int> 的内容用空格隔开输出到屏幕，使用 ostream_iterator 的写法是：",
+      "options": [
+        "A. copy(vec.begin(), vec.end(), ostream_iterator<int>(cout, \" \"));",
+        "B. cout << vec;",
+        "C. vec.print(cout);",
+        "D. ostream_iterator<int>(cout, vec);"
+      ],
+      "answer": "A",
+      "explanation": "ostream_iterator<int>(cout, \" \") 创建一个输出迭代器，每次赋值时向 cout 写入整数后跟一个空格。配合 copy 算法即可将整个 vector 内容输出到屏幕。"
+    },
+    {
+      "section": "3.10",
+      "type": "fill",
+      "question": "istream_iterator 的默认构造函数（不带参数）创建一个____，表示输入流的结束。",
+      "answer": "结束迭代器（past-the-end iterator）",
+      "explanation": "istream_iterator<int>() 相当于容器的 end()，当实际 istream_iterator 读到 EOF 或出错时，会变为与这个默认构造的迭代器相等，用于判断读取是否结束。"
+    }
+  ]
+}

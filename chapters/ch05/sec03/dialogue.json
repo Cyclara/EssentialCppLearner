@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "这一节我们来看个'反面教材'。如果你不知道真·多态，你可能会给每个动物加个叫 Type 的标签，然后写一堆 if-else 去判断。"},
+    {"speaker": "Lina", "expression": "neutral", "text": "这种代码就像堆俄罗斯方块，堆得越高越容易塌。更愁人的是，每次你要给游戏加上新动物，都要把原来的代码挖开重建！"},
+    {"speaker": "Lina", "expression": "happy", "text": "看看这段又臭又长的代码，牢牢记住这种痛苦。下一节，我们将召唤'虚函数'，把这些 if-else 秒得干干净净！"}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "嘿！欢迎来到 C++ 的世界！我是 Lina，你的编程小伙伴~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "说起来，每个 C++ 程序都是从 main() 函数开始执行的。你可以把它想象成游戏的"开始画面"——没有它，整个程序就没法启动。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "对了，C++ 里有个超级重要的东西——分号。每条语句结尾都必须有它。忘记分号是新手的头号噩梦，我也踩过这个坑，不下一百次吧……"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "cout 就是让程序"说话"的工具，cin 则是让程序"听"你说的话。它俩是亲姐妹，一个负责输出，一个负责输入，记住这对 CP 就行了！"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "右边的编辑器里已经有一段完整的代码了，点击"运行"按钮试试看吧！记得在终端里输入你的名字哦~"
+    }
+  ]
+}

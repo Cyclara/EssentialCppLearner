@@ -1,0 +1,24 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "指针……嗯，很多人学 C++ 到这一步就开始头疼了。但别怕，其实核心概念很简单——"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "指针就是个"地址本"。普通变量直接存数据，而指针存的是数据的"住址"。用 & 拿到地址，用 * 去那个地址看值。就这么回事！"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "不过有一条铁律：空指针（nullptr）绝对不能解引用！就好比快递单上写着"无此地址"，你非要去取快递，那只会摔跟头。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "现阶段如果觉得指针头大，可以先跳过也没关系~后续用到函数传参和动态内存时，自然会慢慢理解。先把右边的代码跑一遍感受一下吧！"
+    }
+  ]
+}

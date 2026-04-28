@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "父子类的关系很有意思。建房子（构造）总是先打好地基（父类），再盖楼（子类）。"},
+    {"speaker": "Lina", "expression": "neutral", "text": "拆房子（析构）则反过来，先拆楼（子类），最后刨地基（父类）。"},
+    {"speaker": "Lina", "expression": "happy", "text": "这都是因为子类是建立在父类的基础之上的。对了！一定要牢记'虚析构函数'这五个字。凡是能做老爸的类，一定要把析构函数设成 virtual 哦，否则内存一漏，找 bug 找哭你！"}
+  ]
+}

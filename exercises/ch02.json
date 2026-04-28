@@ -1,0 +1,229 @@
+{
+  "chapter": "第2章 面向过程的编程风格",
+  "exercises": [
+    {
+      "section": "2.1",
+      "type": "choice",
+      "question": "在 C++ 中，下面哪个是函数定义的正确形式？",
+      "options": [
+        "A. int sum(a, b) { return a + b; }",
+        "B. int sum(int a, int b) { return a + b; }",
+        "C. function sum(int a, int b) { return a + b; }",
+        "D. def sum(int a, int b): return a + b"
+      ],
+      "answer": "B",
+      "explanation": "C++ 函数定义需要指定返回类型（int）、函数名（sum）、参数列表（int a, int b）和函数体。选项 A 缺少参数类型，C 使用了错误的 function 关键字，D 是 Python 语法。"
+    },
+    {
+      "section": "2.1",
+      "type": "choice",
+      "question": "如果一个函数的返回类型声明为 int，但函数体内没有 return 语句，会发生什么？",
+      "options": [
+        "A. 编译一定报错",
+        "B. 程序运行时会崩溃",
+        "C. 行为是未定义的（undefined behavior），但有些编译器只会给出警告",
+        "D. 函数会自动返回 0"
+      ],
+      "answer": "C",
+      "explanation": "C++ 标准规定，非 void 函数如果执行到末尾没有 return，行为是未定义的。大多数编译器会给出警告但仍然能编译通过（加上 -Wall 可以看到警告）。注意这不同于 main 函数——main 不加 return 会默认返回 0。"
+    },
+    {
+      "section": "2.1",
+      "type": "fill",
+      "question": "在 C++ 中，函数的___________告诉编译器函数的名字、返回类型和参数类型，但不包含函数体；而___________则包含完整的实现代码。",
+      "answer": "声明（declaration）；定义（definition）",
+      "explanation": "函数声明（如 int max(int, int);）只提供签名，用于编译时类型检查；函数定义提供实际的实现代码。通常声明放在头文件，定义放在源文件。"
+    },
+    {
+      "section": "2.2",
+      "type": "choice",
+      "question": "关于 C++ 函数调用的参数传递，以下说法正确的是？",
+      "options": [
+        "A. 函数内部修改参数会影响调用者传入的变量",
+        "B. 默认情况下，参数是传值传递（pass by value），函数内部修改参数不会影响原来的变量",
+        "C. C++ 默认使用传引用传递",
+        "D. 数组作为参数时是传值传递的，整个数组会被复制"
+      ],
+      "answer": "B",
+      "explanation": "C++ 默认使用传值传递，函数得到的是实参的一个副本，修改副本不影响原变量。要修改原变量需要传引用或传指针。注意：数组作为参数时会退化为指针，并不会复制整个数组。"
+    },
+    {
+      "section": "2.2",
+      "type": "choice",
+      "question": "有如下代码：\n\nint square(int x) { return x * x; }\n\nint main() {\n    int a = 5;\n    int b = square(a);\n    return 0;\n}\n\n当调用 square(a) 时，形参 x 的值是多少？",
+      "options": [
+        "A. 变量 a 的地址",
+        "B. 5",
+        "C. 不确定，因为 a 没有被直接传入",
+        "D. 25"
+      ],
+      "answer": "B",
+      "explanation": "在传值调用中，实参 a 的值 5 被复制给形参 x。square 函数内部使用这个副本进行计算，不会影响 main 中的变量 a。"
+    },
+    {
+      "section": "2.3",
+      "type": "choice",
+      "question": "函数声明为 void print(int a, int b = 10, int c = 20); 以下哪个调用是合法的？",
+      "options": [
+        "A. print(1, , 30);",
+        "B. print(1, 2, 3);",
+        "C. print(, , 30);",
+        "D. print(c = 30);"
+      ],
+      "answer": "B",
+      "explanation": "C++ 中默认参数必须从右向左连续提供，不能跳过中间的参数。所以 print(1, 2, 3) 是合法的，但 print(1, , 30) 跳过了 b。print(, , 30) 跳过了 a 和 b。print(c = 30) 不是合法的调用语法。"
+    },
+    {
+      "section": "2.3",
+      "type": "fill",
+      "question": "在 C++ 中，默认参数必须从___________向___________依次指定，且一旦为某个参数提供了默认值，它___________（填"左侧"或"右侧"）的所有参数都必须有默认值。",
+      "answer": "右；左；右侧",
+      "explanation": "默认参数必须从参数列表的右侧开始依次指定。例如 void f(int a, int b = 1, int c = 2); 是合法的，但 void f(int a = 1, int b, int c = 2); 不合法，因为 b 没有默认值却出现在 a（有默认值）的右侧。"
+    },
+    {
+      "section": "2.4",
+      "type": "choice",
+      "question": "关于局部静态对象（local static object），以下说法正确的是？",
+      "options": [
+        "A. 它在函数每次被调用时都会重新初始化",
+        "B. 它在程序的整个生命周期内只会被初始化一次，并且函数返回后它的值仍然保留",
+        "C. 它的作用域是整个程序",
+        "D. 它不能用于基本类型（如 int、double）"
+      ],
+      "answer": "B",
+      "explanation": "局部静态对象在程序第一次执行到它的声明时被初始化，之后函数调用都会使用同一个变量，它的值在函数调用之间持久存在。但它的作用域仍然是它所在的函数内部，不能从外部访问。"
+    },
+    {
+      "section": "2.4",
+      "type": "fill",
+      "question": "阅读以下代码，在横线处填上正确的输出：\n\nint counter() {\n    static int count = 0;\n    return ++count;\n}\n\nint main() {\n    cout << counter() << endl;\n    cout << counter() << endl;\n    cout << counter() << endl;\n    return 0;\n}\n\n输出：\n____\n____\n____",
+      "answer": "1\n2\n3",
+      "explanation": "static int count = 0 只在第一次调用时初始化一次。每次调用 ++count 都会在之前的值上递增，所以三次调用分别返回 1、2、3。如果去掉 static，每次都会重新创建并初始化为 0，结果会是 1、1、1。"
+    },
+    {
+      "section": "2.5",
+      "type": "choice",
+      "question": "关于 inline 函数，以下说法错误的是？",
+      "options": [
+        "A. inline 关键字只是向编译器提出建议，编译器可以选择忽略",
+        "B. inline 函数可以避免函数调用的开销（如参数压栈、跳转等）",
+        "C. 函数体很大的函数适合声明为 inline",
+        "D. inline 函数的定义通常放在头文件中"
+      ],
+      "answer": "C",
+      "explanation": "inline 适合非常短小、频繁调用的函数。对于函数体很大的函数，内联会导致代码膨胀、增大可执行文件体积，甚至可能降低性能。编译器通常会自动忽略对大型函数的 inline 请求。"
+    },
+    {
+      "section": "2.5",
+      "type": "choice",
+      "question": "以下哪种情况最适合使用 inline 函数？",
+      "options": [
+        "A. 一个包含 500 行复杂逻辑的函数",
+        "B. 一个递归函数",
+        "C. 一个只有一两行代码、被频繁调用的 getter/setter 函数",
+        "D. 一个调用自身的有 1000 行递归函数"
+      ],
+      "answer": "C",
+      "explanation": "Inline 最适合短小（通常 1-5 行）、频繁调用的函数。对于大型函数，内联带来的代码膨胀弊大于利。递归函数通常不能真正内联（编译器会忽略 inline 请求）。"
+    },
+    {
+      "section": "2.6",
+      "type": "choice",
+      "question": "以下哪组函数构成了合法的重载（overload）？",
+      "options": [
+        "A. int max(int a, int b); 和 double max(int a, int b);",
+        "B. int max(int a, int b); 和 int max(int a, int b, int c);",
+        "C. int max(int a, int b); 和 double max(int a, int b);",
+        "D. int max(int a, int b) 和 int MAX(int a, int b);"
+      ],
+      "answer": "B",
+      "explanation": "函数重载要求函数名相同但参数列表不同（参数个数或参数类型不同）。选项 B 的参数个数不同，构成重载。选项 A 和 C 仅返回类型不同，不构成重载（C++ 不支持仅按返回类型区分重载）。选项 D 的函数名不同，不叫重载。"
+    },
+    {
+      "section": "2.6",
+      "type": "choice",
+      "question": "有如下重载函数：\n\nvoid print(int x);\nvoid print(double x);\nvoid print(string x);\n\n执行 print(42) 会调用哪个版本？",
+      "options": [
+        "A. void print(int x)",
+        "B. void print(double x)",
+        "C. void print(string x)",
+        "D. 编译错误，因为存在歧义"
+      ],
+      "answer": "A",
+      "explanation": "编译器会根据实参类型匹配最合适的重载版本。42 是 int 类型，所以会精确匹配 void print(int x)。只有当没有精确匹配时，编译器才会考虑隐式类型转换。"
+    },
+    {
+      "section": "2.7",
+      "type": "choice",
+      "question": "以下模板函数的定义，调用时 T 被推导为什么类型？\n\ntemplate <typename T>\nT max(T a, T b) {\n    return a > b ? a : b;\n}\n\nint main() {\n    cout << max(3, 7) << endl;\n    return 0;\n}",
+      "options": [
+        "A. int",
+        "B. double",
+        "C. 编译错误",
+        "D. 无法确定"
+      ],
+      "answer": "A",
+      "explanation": "编译器通过实参 3 和 7 的类型（都是 int）推导出 T 为 int。模板函数就像一个"蓝图"，编译器根据实际调用生成具体的函数版本。"
+    },
+    {
+      "section": "2.7",
+      "type": "fill",
+      "question": "用 C++ 模板函数语法，补全以下代码，使其可以交换任意类型的两个变量：\n\ntemplate <____________>\n____________ swap(____________ a, ____________ b) {\n    T temp = a;\n    a = b;\n    b = temp;\n}",
+      "answer": "typename T；void；T&；T&",
+      "explanation": "模板参数用 template <typename T> 声明，T 是一个类型占位符。为了实现交换，参数需要用引用 T& 才能修改调用者传入的变量。因为只是交换值不需要返回值，所以返回类型为 void。"
+    },
+    {
+      "section": "2.8",
+      "type": "choice",
+      "question": "已知函数 int add(int a, int b) { return a + b; }，哪个选项正确声明了一个指向该函数的函数指针？",
+      "options": [
+        "A. int *pf(int a, int b);",
+        "B. int (*pf)(int, int);",
+        "C. int *pf(int, int);",
+        "D. pf = &add;"
+      ],
+      "answer": "B",
+      "explanation": "函数指针的声明格式为：返回类型 (*指针名)(参数类型列表)。int (*pf)(int, int) 声明了一个指向"返回 int、接受两个 int 参数"的函数的指针。选项 A 和 C 实际上声明了一个返回 int* 的函数。"
+    },
+    {
+      "section": "2.8",
+      "type": "choice",
+      "question": "函数指针的主要用途是什么？",
+      "options": [
+        "A. 加速函数的执行速度",
+        "B. 允许在运行时动态决定调用哪个函数，增强代码的灵活性",
+        "C. 减少代码的编译时间",
+        "D. 让函数可以返回多个值"
+      ],
+      "answer": "B",
+      "explanation": "函数指针可以在运行时决定调用哪个函数，常用于回调机制、策略模式等场景。比如标准库的 qsort 函数通过函数指针接受一个比较函数，让同一个排序算法可以处理不同类型的数据。"
+    },
+    {
+      "section": "2.9",
+      "type": "choice",
+      "question": "以下关于头文件的说法，错误的是？",
+      "options": [
+        "A. 头文件通常包含函数声明、类定义、宏定义等",
+        "B. #include 指令的作用是将头文件的内容复制到当前文件中",
+        "C. 函数定义（实现）通常也放在头文件中",
+        "D. 使用头文件可以方便地在多个源文件中共享声明"
+      ],
+      "answer": "C",
+      "explanation": "通常函数声明放在头文件（.h），函数定义（实现）放在源文件（.cpp）。如果函数定义放在头文件并被多个源文件包含，会导致重复定义错误（除非是 inline 函数或模板函数）。"
+    },
+    {
+      "section": "2.9",
+      "type": "fill",
+      "question": "防止头文件被重复包含的预处理指令写法是：\n\n#ifndef ___________\n#define ___________\n\n// 头文件内容\n\n___________",
+      "answer": "MY_HEADER_H\nMY_HEADER_H\n#endif",
+      "explanation": "这种结构称为 include guard。当第一次包含该头文件时，MY_HEADER_H 未定义，所以进入 #ifndef 分支并定义 MY_HEADER_H。后续再次包含时，MY_HEADER_H 已定义，整个内容被跳过，从而避免重复定义错误。也可以用 #pragma once 实现相同效果。"
+    },
+    {
+      "section": "2.9",
+      "type": "fill",
+      "question": "在多文件编程中，头文件主要存放___________（如函数原型、类定义），而源文件存放___________（如函数实现）。这样可以实现声明与实现的分离。",
+      "answer": "声明；定义",
+      "explanation": "头文件负责告诉编译器"有什么"（声明），源文件负责告诉编译器"怎么做"（定义）。这种分离有以下好处：隐藏实现细节、减少编译依赖、便于代码复用。"
+    }
+  ]
+}

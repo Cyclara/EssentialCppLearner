@@ -1,0 +1,29 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "到这一节，程序终于不再是"一条道走到黑"了！有了 if 和循环，你的程序开始有了"智商"~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "if-else 就像人生的分岔路——满足条件走这条路，不满足走那条路。记住大括号一定要加哦，不然 if 只管一行，bug 藏得可深了。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "switch 适合精准匹配，但每个 case 后面必须跟 break，不然代码会像多米诺骨牌一样一路"穿透"下去！"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "while 循环就像个固执的小孩：'条件满足吗？满足！那再来一次！还满足吗？满足！再来！' 直到有一天不满足了才罢休~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "右边的代码是一个猜数字小游戏，你来猜，计算机来判！试试你几次能猜中？"
+    }
+  ]
+}

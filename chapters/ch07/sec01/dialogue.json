@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "想象一下我们在一个高层大建筑的底商打怪。当我们遇到一只打不过的 BOSS 时，我们不能就这么默默等死或者偷偷跑掉吧？"},
+    {"speaker": "Lina", "expression": "happy", "text": "这时候就要掏出 throw 手雷！这颗手雷不仅会立刻炸碎当前的所有工作，而且还会把刺耳的警报声传达到顶楼的总指挥部去！"}
+  ]
+}

@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"happy","text":"默认参数就是给参数一个"保底值"。调用者嫌麻烦可以不传，函数自动用默认值，超省事！"},{"speaker":"Lina","expression":"neutral","text":"记住一条规则：默认参数必须从右往左排。就像排队一样，有默认值的只能站后排~"}]}

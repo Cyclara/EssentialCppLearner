@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"happy","text":"重载 << 运算符后，你的类就能直接用 cout 输出了！再也不用每次都手动拼格式字符串~"},{"speaker":"Lina","expression":"neutral","text":"记住两个要点：用 friend 让它能访问 private 成员，返回 ostream& 支持链式调用。这是标准模板，照着写就行！"}]}

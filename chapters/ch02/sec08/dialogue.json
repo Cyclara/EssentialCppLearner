@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"函数指针……说实话这个语法确实有点辣眼睛。但核心概念很酷：你可以把函数像变量一样传来传去！"},{"speaker":"Lina","expression":"happy","text":"初学阶段知道有这么个东西就行。以后学了 lambda 表达式，你会发现更简洁的写法~"}]}

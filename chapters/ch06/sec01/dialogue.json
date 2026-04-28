@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "想象一下，你是个工匠，有人让你打一个存钱罐。但明天他又要你打一个存剑柄的罐子，尺寸都不一样！是不是很崩溃？"},
+    {"speaker": "Lina", "expression": "happy", "text": "这时候你就需要魔法：Template 模板！你直接打造一个'百变收纳盒'，给它一张名为 T 的空白标签纸。等用户用的时候，在标签纸上填上 'int' 或 'string'，收纳盒就自动变形啦！"}
+  ]
+}

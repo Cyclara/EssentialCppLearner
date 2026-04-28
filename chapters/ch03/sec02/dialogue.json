@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"迭代器就是"万能版指针"。指针只能玩数组，迭代器可以玩 vector、list、map 等所有容器！"},{"speaker":"Lina","expression":"happy","text":"用法跟指针一模一样：* 取值，++ 移动。begin() 是起点，end() 是哨兵。唯一烦的是类型名太长——用 auto 就轻松了~"}]}

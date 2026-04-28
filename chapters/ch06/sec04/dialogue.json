@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "光说不练假把式。现在咱们就把之前学过的 C++ 内存管理、引用传递和模板，拼装成一把超级武器——打造自己的 MyVector！"},
+    {"speaker": "Lina", "expression": "happy", "text": "一旦你把这个写完，你会觉得 STL 也没那么高不可攀嘛！无非也就是写出这么一个万能的模子，然后再把它精雕细琢而已。"}
+  ]
+}

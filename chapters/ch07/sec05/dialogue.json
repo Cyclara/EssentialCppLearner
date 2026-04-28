@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "抛出字符串是很业余的做法。如果你想让自己的代码看起来像是顶级极客写的，那就统统扔标准库抛出来的异常！"},
+    {"speaker": "Lina", "expression": "happy", "text": "C++ 的异常网像黑洞一样强大。因为有了多态，你只要设置一张网 catch (const std::exception& ex)，就能接住它成百上千种千奇百怪的子异常，并让它们乖乖交代事发的全过程。"},
+    {"speaker": "Lina", "expression": "happy", "text": "🎉🎉🎉 恭喜你！《Essential C++》的全部教学篇章，由于你的坚持不懈，已经被我们彻底啃完了！快去运行下最后一个代码，然后给自己的大脑狠狠放个假吧！"}
+  ]
+}

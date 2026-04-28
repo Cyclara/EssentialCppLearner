@@ -1,0 +1,76 @@
+{
+    "第1章 C++ 编程基础 (Basic C++ Programming)": {
+        "1.1 如何撰写 C++ 程序": "ch01/sec01",
+        "1.2 对象的定义与初始化": "ch01/sec02",
+        "1.3 撰写表达式": "ch01/sec03",
+        "1.4 条件语句和循环语句": "ch01/sec04",
+        "1.5 如何运用 Array 和 Vector": "ch01/sec05",
+        "1.6 指针带来弹性": "ch01/sec06",
+        "1.7 文件的读写": "ch01/sec07"
+    },
+    "第2章 面向过程的编程风格 (Procedural Programming)": {
+        "2.1 如何编写函数": "ch02/sec01",
+        "2.2 调用函数": "ch02/sec02",
+        "2.3 提供默认参数值": "ch02/sec03",
+        "2.4 使用局部静态对象": "ch02/sec04",
+        "2.5 声明 inline 函数": "ch02/sec05",
+        "2.6 提供重载函数": "ch02/sec06",
+        "2.7 定义并使用模板函数": "ch02/sec07",
+        "2.8 函数指针带来更大的弹性": "ch02/sec08",
+        "2.9 设定头文件": "ch02/sec09"
+    },
+    "第3章 泛型编程风格 (Generic Programming)": {
+        "3.1 指针的算术运算": "ch03/sec01",
+        "3.2 了解 Iterator（泛型指针）": "ch03/sec02",
+        "3.3 所有容器的共通操作": "ch03/sec03",
+        "3.4 使用顺序性容器": "ch03/sec04",
+        "3.5 使用泛型算法": "ch03/sec05",
+        "3.6 如何设计一个泛型算法": "ch03/sec06",
+        "3.7 使用 Map": "ch03/sec07",
+        "3.8 使用 Set": "ch03/sec08",
+        "3.9 如何使用 Iterator Inserter": "ch03/sec09",
+        "3.10 使用 iostream Iterator": "ch03/sec10"
+    },
+    "第4章 基于对象的编程风格 (Object-Based Programming)": {
+        "4.1 如何实现一个 Class": "ch04/sec01",
+        "4.2 什么是构造函数和析构函数": "ch04/sec02",
+        "4.3 何谓 mutable 和 const": "ch04/sec03",
+        "4.4 什么是 this 指针": "ch04/sec04",
+        "4.5 静态类成员": "ch04/sec05",
+        "4.6 打造一个 Iterator Class": "ch04/sec06",
+        "4.7 合作关系必须建立在友谊的基础上": "ch04/sec07",
+        "4.8 实现一个 copy assignment operator": "ch04/sec08",
+        "4.9 实现一个 function object": "ch04/sec09",
+        "4.10 重载 iostream 运算符": "ch04/sec10",
+        "4.11 指针，指向 Class Member Function": "ch04/sec11"
+    },
+    "第5章 面向对象编程风格 (Object-Oriented Programming)": {
+        "5.1 面向对象编程概念": "ch05/sec01",
+        "5.2 漫游：面向对象编程思维": "ch05/sec02",
+        "5.3 不带继承的多态": "ch05/sec03",
+        "5.4 定义一个抽象基类": "ch05/sec04",
+        "5.5 定义一个派生类": "ch05/sec05",
+        "5.6 运用继承体系": "ch05/sec06",
+        "5.7 基类应该多么抽象": "ch05/sec07",
+        "5.8 初始化、析构、复制": "ch05/sec08",
+        "5.9 在派生类中定义一个虚函数": "ch05/sec09",
+        "5.10 运行时的类型鉴定机制": "ch05/sec10"
+    },
+    "第6章 以 Template 进行编程 (Programming with Templates)": {
+        "6.1 被参数化的类型": "ch06/sec01",
+        "6.2 Class Template 的定义": "ch06/sec02",
+        "6.3 Template 类型参数的处理": "ch06/sec03",
+        "6.4 实现一个 Class Template": "ch06/sec04",
+        "6.5 一个以 Function Template 完成的 Output 运算符": "ch06/sec05",
+        "6.6 常量表达式与默认参数值": "ch06/sec06",
+        "6.7 以 Template 参数作为一种设计策略": "ch06/sec07",
+        "6.8 Member Template Function": "ch06/sec08"
+    },
+    "第7章 异常处理 (Exception Handling)": {
+        "7.1 抛出异常": "ch07/sec01",
+        "7.2 捕获异常": "ch07/sec02",
+        "7.3 提炼异常": "ch07/sec03",
+        "7.4 局部资源管理": "ch07/sec04",
+        "7.5 标准异常": "ch07/sec05"
+    }
+}

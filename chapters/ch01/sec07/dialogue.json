@@ -1,0 +1,24 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "程序一关数据就没了？那多可惜！文件读写就是帮你的程序学会"存档"和"读档"。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "ofstream 负责写文件，ifstream 负责读文件。用法跟 cout 和 cin 几乎一模一样，只是数据的去向从屏幕变成了文件~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "有个好习惯一定要养成：打开文件后先检查有没有成功！文件不存在、路径错误都会导致失败，不检查就直接用，后果自负哦……"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "恭喜你！学完第一章了！你已经掌握了 C++ 最基础的知识：变量、运算符、条件、循环、数组、指针和文件。赶紧运行右边的代码试试吧~"
+    }
+  ]
+}

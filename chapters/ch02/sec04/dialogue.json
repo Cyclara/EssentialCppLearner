@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"普通局部变量每次调用函数都会重生——就像重开一局游戏，进度归零。"},{"speaker":"Lina","expression":"happy","text":"但 static 局部变量就像自动存档！函数结束后它不会消失，下次再进来还是上次的值。超方便~"}]}

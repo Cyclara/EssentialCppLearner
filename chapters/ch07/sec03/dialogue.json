@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "抛一个裸光光的 int 或者是 string，就像给急救中心打了个电话只喊了一句'救命'然后就挂掉。这让赶来救援的人一脸懵逼啊。"},
+    {"speaker": "Lina", "expression": "happy", "text": "如果你丢回去的是一个带有错误代码、甚至还有解决方案的专属'异常对象'，那可就是王牌特工级别的求救了。记得，接这个特工对象时，一定得用引用传递接住（const &）哦！"}
+  ]
+}

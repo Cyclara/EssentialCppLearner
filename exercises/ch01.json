@@ -1,0 +1,254 @@
+{
+  "chapter": "第1章 C++ 编程基础",
+  "exercises": [
+    {
+      "section": "1.1",
+      "type": "choice",
+      "question": "每个 C++ 程序的入口是哪个函数？",
+      "options": [
+        "A. entry()",
+        "B. main()",
+        "C. start()",
+        "D. begin()"
+      ],
+      "answer": "B",
+      "explanation": "C++ 规定 main() 是程序的入口函数，程序从 main() 的第一条语句开始执行。"
+    },
+    {
+      "section": "1.1",
+      "type": "choice",
+      "question": "以下哪行代码可以在控制台输出 \"Hello, C++\"（不包含引号）？",
+      "options": [
+        "A. cin << \"Hello, C++\";",
+        "B. cout >> \"Hello, C++\";",
+        "C. cout << \"Hello, C++\";",
+        "D. print(\"Hello, C++\");"
+      ],
+      "answer": "C",
+      "explanation": "cout 配合左移运算符 << 用于输出。cin 用于输入，方向相反。"
+    },
+    {
+      "section": "1.1",
+      "type": "choice",
+      "question": "使用 cout 和 cin 之前，需要包含哪个头文件？",
+      "options": [
+        "A. #include <string>",
+        "B. #include <fstream>",
+        "C. #include <cstdlib>",
+        "D. #include <iostream>"
+      ],
+      "answer": "D",
+      "explanation": "iostream 头文件定义了 cin、cout、cerr 等标准输入输出对象。"
+    },
+    {
+      "section": "1.2",
+      "type": "choice",
+      "question": "下面哪种方式是 C++ 中推荐的对象初始化方式？",
+      "options": [
+        "A. int x = 10;",
+        "B. int x(10);",
+        "C. 以上两种都可以",
+        "D. int x {10};"
+      ],
+      "answer": "C",
+      "explanation": "C++ 支持多种初始化方式：赋值语法 int x = 10;、构造函数语法 int x(10); 以及 C++11 引入的花括号初始化 int x{10};，它们在基础类型上都有效。"
+    },
+    {
+      "section": "1.2",
+      "type": "choice",
+      "question": "以下哪个变量名是合法的 C++ 标识符？",
+      "options": [
+        "A. 2nd_value",
+        "B. my-value",
+        "C. my_value",
+        "D. int"
+      ],
+      "answer": "C",
+      "explanation": "C++ 标识符只能以字母或下划线开头，不能以数字开头（A 错），不能包含连字符（B 错），不能是关键字（D 错）。下划线命名是合法的。"
+    },
+    {
+      "section": "1.2",
+      "type": "choice",
+      "question": "定义 double 类型的变量时，以下哪个写法是错误的？",
+      "options": [
+        "A. double pi = 3.14;",
+        "B. double pi(3.14);",
+        "C. double pi = \"3.14\";",
+        "D. double pi {3.14};"
+      ],
+      "answer": "C",
+      "explanation": "double 类型存储浮点数，而 \"3.14\" 是字符串字面值，类型不匹配，不能直接赋值给 double 变量。"
+    },
+    {
+      "section": "1.3",
+      "type": "choice",
+      "question": "int result = 10 % 3; 执行后 result 的值是多少？",
+      "options": [
+        "A. 3",
+        "B. 1",
+        "C. 0",
+        "D. 3.33"
+      ],
+      "answer": "B",
+      "explanation": "% 是取模（求余）运算符。10 除以 3 得 3 余 1，所以结果是 1。注意 % 只能用于整数类型。"
+    },
+    {
+      "section": "1.3",
+      "type": "choice",
+      "question": "表达式 5 + 2 * 3 的值是多少？",
+      "options": [
+        "A. 21",
+        "B. 11",
+        "C. 17",
+        "D. 13"
+      ],
+      "answer": "B",
+      "explanation": "乘法的优先级高于加法，所以先算 2 * 3 = 6，再算 5 + 6 = 11。"
+    },
+    {
+      "section": "1.3",
+      "type": "fill",
+      "question": "已知 int x = 5; 执行 x += 3; 后 x 的值是____。",
+      "answer": "8",
+      "explanation": "x += 3 是 x = x + 3 的简写，所以 x 变为 5 + 3 = 8。这种复合赋值运算符在 C++ 中很常见。"
+    },
+    {
+      "section": "1.4",
+      "type": "choice",
+      "question": "以下代码输出是什么？\nint score = 75;\nif (score >= 60) {\n    cout << \"及格\";\n} else {\n    cout << \"不及格\";\n}",
+      "options": [
+        "A. 及格",
+        "B. 不及格",
+        "C. 75",
+        "D. 什么都不输出"
+      ],
+      "answer": "A",
+      "explanation": "75 >= 60 条件为 true，所以执行 if 分支中的 cout << \"及格\";，跳过 else 分支。"
+    },
+    {
+      "section": "1.4",
+      "type": "choice",
+      "question": "以下 for 循环执行完毕后，sum 的值是多少？\nint sum = 0;\nfor (int i = 1; i <= 5; ++i) {\n    sum += i;\n}",
+      "options": [
+        "A. 10",
+        "B. 15",
+        "C. 20",
+        "D. 5"
+      ],
+      "answer": "B",
+      "explanation": "循环将 1 到 5 累加到 sum 中：1+2+3+4+5 = 15。循环条件是 i <= 5，当 i 变成 6 时条件为 false 退出。"
+    },
+    {
+      "section": "1.4",
+      "type": "fill",
+      "question": "下面代码会在屏幕上输出____个 \"Hello\"。\nint i = 0;\nwhile (i < 3) {\n    cout << \"Hello\";\n    ++i;\n}",
+      "answer": "3",
+      "explanation": "i 从 0 开始，每次循环加 1，当 i 为 0、1、2 时条件为 true，输出 \"Hello\"，i 为 3 时退出循环。"
+    },
+    {
+      "section": "1.5",
+      "type": "choice",
+      "question": "int arr[5] = {10, 20, 30, 40, 50}; 访问第一个元素（值 10）的正确方式是？",
+      "options": [
+        "A. arr[1]",
+        "B. arr[0]",
+        "C. arr(0)",
+        "D. arr[5]"
+      ],
+      "answer": "B",
+      "explanation": "C++ 数组下标从 0 开始，所以第一个元素是 arr[0]。arr[1] 是第二个元素 20，arr[5] 已越界（下标 0-4 有效）。"
+    },
+    {
+      "section": "1.5",
+      "type": "choice",
+      "question": "使用 vector 需要包含哪个头文件？",
+      "options": [
+        "A. #include <array>",
+        "B. #include <iostream>",
+        "C. #include <vector>",
+        "D. #include <list>"
+      ],
+      "answer": "C",
+      "explanation": "vector 是 C++ 标准库提供的动态数组容器，定义在 <vector> 头文件中。"
+    },
+    {
+      "section": "1.5",
+      "type": "choice",
+      "question": "声明 vector<int> vec = {1, 2, 3}; 后，vec.size() 的值是？",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 0",
+        "D. 不确定"
+      ],
+      "answer": "B",
+      "explanation": "vec 初始化时包含了 3 个元素（1, 2, 3），size() 返回容器中元素的个数，所以是 3。"
+    },
+    {
+      "section": "1.6",
+      "type": "choice",
+      "question": "已知 int val = 42; 要定义指向 val 的指针，以下哪个写法正确？",
+      "options": [
+        "A. int ptr = &val;",
+        "B. int* ptr = &val;",
+        "C. int* ptr = val;",
+        "D. int& ptr = val;"
+      ],
+      "answer": "B",
+      "explanation": "int* ptr 声明了一个指向 int 类型的指针，&val 取 val 的地址赋值给指针。A 错在不能用普通 int 存地址。"
+    },
+    {
+      "section": "1.6",
+      "type": "choice",
+      "question": "执行以下代码后，输出是什么？\nint val = 10;\nint* ptr = &val;\n*ptr = 20;\ncout << val;",
+      "options": [
+        "A. 10",
+        "B. 20",
+        "C. val 的地址",
+        "D. 编译错误"
+      ],
+      "answer": "B",
+      "explanation": "*ptr = 20; 通过指针解引用修改了 ptr 指向的内存单元，即 val 所在的位置，所以 val 也变为 20。"
+    },
+    {
+      "section": "1.6",
+      "type": "fill",
+      "question": "已知 int vals[] = {1, 2, 3}; int* p = vals; 此时 *p 的值是____。",
+      "answer": "1",
+      "explanation": "数组名 vals 在表达式中会被转换为指向第一个元素的指针，所以 p 指向 vals[0]，*p 即为 1。"
+    },
+    {
+      "section": "1.7",
+      "type": "choice",
+      "question": "要从文件中读取数据，应该使用哪个头文件和类？",
+      "options": [
+        "A. <fstream> 中的 ofstream",
+        "B. <fstream> 中的 ifstream",
+        "C. <iostream> 中的 cin",
+        "D. <fstream> 中的 fstream"
+      ],
+      "answer": "B",
+      "explanation": "ifstream（input file stream）用于从文件中读取数据。ofstream 用于写入文件，fstream 可读可写。它们都在 <fstream> 头文件中。"
+    },
+    {
+      "section": "1.7",
+      "type": "choice",
+      "question": "将字符串 \"Hello\" 写入文件时，以下用法正确的是？",
+      "options": [
+        "A. ifstream ofs(\"output.txt\"); ofs << \"Hello\";",
+        "B. ofstream ofs(\"output.txt\"); ofs >> \"Hello\";",
+        "C. ofstream ofs(\"output.txt\"); ofs << \"Hello\";",
+        "D. ofstream ofs(\"output.txt\"); cout << \"Hello\";"
+      ],
+      "answer": "C",
+      "explanation": "写入文件使用 ofstream，并用 << 运算符。A 错在用 ifstream（只能读），B 错在方向反了（>> 是读取），D 错在输出到了控制台而非文件。"
+    },
+    {
+      "section": "1.7",
+      "type": "fill",
+      "question": "使用 ifstream 读取文件后，调用____函数可以检查文件是否成功打开。",
+      "answer": "is_open()",
+      "explanation": "is_open() 是文件流对象的成员函数，返回 bool 值，true 表示文件成功打开。常用写法：if (!ifile.is_open()) { /* 处理错误 */ }。"
+    }
+  ]
+}

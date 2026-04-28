@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"第三章来了！这一章讲的是"泛型编程"——先从指针算术开始热身。数组名其实就是指向第一个元素的指针哦~"},{"speaker":"Lina","expression":"happy","text":"p+1 不是地址加1，而是跳到下一个元素的位置。这个"起点+哨兵"的遍历模式，后面学迭代器的时候你会再次见到！"}]}

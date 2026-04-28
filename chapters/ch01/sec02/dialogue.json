@@ -1,0 +1,29 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "这一节讲的是"变量"——你可以把它理解为一个个有名字的小盒子，每个盒子只能装特定类型的东西。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "int 装整数，double 装小数，char 装单个字符，bool 装真假值，string 装一段文字。五种盒子，记住它们的名字就成功一大半了！"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "对了，给变量起名字也有讲究——不能数字开头，不能跟关键字撞名，大小写还敏感。总之就是：别太任性。"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "还有个好东西叫 const，在变量前面加上它，就像给盒子上了锁——只能看不能改。防止你手滑搞出 bug~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "右边的代码让你输入出生年份，然后算出年龄，试试运行吧！之后可以自己改改，加点新功能~"
+    }
+  ]
+}

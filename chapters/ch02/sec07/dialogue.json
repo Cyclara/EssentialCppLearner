@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"happy","text":"模板就是"万能模具"！写一次代码，int 能用、double 能用、string 也能用。这才是真正的 DRY（Don't Repeat Yourself）！"},{"speaker":"Lina","expression":"neutral","text":"template <typename T> 里的 T 就是个占位符。编译器看到你传了 int 进去，就自动帮你生成 int 版本。魔法一样~"}]}

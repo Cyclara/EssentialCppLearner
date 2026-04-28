@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"this 指针就是对象的"自我意识"——它让成员函数知道自己在为哪个对象服务。当参数名和成员名撞车时，this-> 就是救星！"},{"speaker":"Lina","expression":"happy","text":"return *this 可以实现链式调用，像 builder.setA(1).setB(2).build() 这样一条龙操作。超帅的写法~"}]}

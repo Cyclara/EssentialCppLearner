@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"默认的赋值是"浅拷贝"——复制指针地址而不是内容。如果类里有 new 出来的内存，必须自己写深拷贝版本！"},{"speaker":"Lina","expression":"happy","text":"记住"三法则"：析构、拷贝构造、拷贝赋值——如果需要自定义其中一个，通常三个都得一起写。这是避免内存 bug 的铁律~"}]}

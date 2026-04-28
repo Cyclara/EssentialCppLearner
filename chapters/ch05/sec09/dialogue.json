@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "重写虚函数有一个特别容易踩的坑，那就是'虚假重写'。如果你不小心把参数类型搞错哪怕一点点，或者漏写了一个 const，C++ 都会觉得你是在写一个全新的函数！"},
+    {"speaker": "Lina", "expression": "happy", "text": "所以，C++11 给我们送来了 override 这个神器。你就尽管把它贴在函数尾巴上，只要出现任何不对劲，编译器立马帮你报警！这就是最完美的护身符~"}
+  ]
+}

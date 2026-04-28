@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"当代码量大了之后，把所有东西塞一个文件就是灾难。头文件帮你把"菜单"和"做菜过程"分开——清爽多了！"},{"speaker":"Lina","expression":"happy","text":"记住：.h 存声明（"长什么样"），.cpp 存定义（"怎么做"）。还有 include guard 要加——三行咒语保平安！恭喜完成第二章！🎉"}]}

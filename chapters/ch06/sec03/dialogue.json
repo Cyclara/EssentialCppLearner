@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "模板可是个极其宽容的家伙，你把一头大象（巨型对象）塞进去，它也会高高兴兴收下。但这就苦了程序的性能了。"},
+    {"speaker": "Lina", "expression": "happy", "text": "所以，咱们定个规矩：写模板遇到需要传参时，一律用 'const T&' 也就是常量引用！不管是传个轻薄的 int，还是传重达上千兆的巨大结构体，保证安全又光速！"}
+  ]
+}

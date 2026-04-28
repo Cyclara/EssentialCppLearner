@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "happy", "text": "见证奇迹的时刻到了！这是整个 C++ 里最让人觉得'酷炫'的操作，它叫做动态多态！"},
+    {"speaker": "Lina", "expression": "neutral", "text": "通过传递基类的指针或者引用，你可以无缝接入成百上千种未来的子类！就算十几年后有人加了一个'恐龙'类，你的老旧循环代码居然也能完美调用恐龙的吼叫声！"},
+    {"speaker": "Lina", "expression": "happy", "text": "这就是为什么大型软件不用一长串的 if-else 来堆积功能的原因。把数据抽象化，用多态来实现各自的本领。感受它的强大吧！"}
+  ]
+}

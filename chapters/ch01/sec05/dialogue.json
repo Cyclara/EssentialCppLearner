@@ -1,0 +1,29 @@
+{
+  "dialogues": [
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "如果要管一堆同类型的数据，一个一个定义变量就太蠢了。这时候就需要"容器"来帮忙——数组和 vector 就是干这个的！"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "数组的下标从 0 开始，这是 C++ 的铁律。5 个元素的下标是 0~4，不是 1~5。刚开始会觉得别扭，习惯了就好~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "不过我更推荐你用 vector！它大小可变、用法灵活，还有 .size() 可以随时查看有多少元素——简直是数组的升级版！"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "neutral",
+      "text": "vector 的 push_back() 可以随时往末尾添加新数据，就好像一个可以无限延长的文件架。超好用的~"
+    },
+    {
+      "speaker": "Lina",
+      "expression": "happy",
+      "text": "右边的代码会让你输入几个成绩，然后算出平均分和最高分。试着运行一下吧！"
+    }
+  ]
+}

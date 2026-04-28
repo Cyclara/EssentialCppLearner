@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "传值和传址是这一节的重头戏！传值就像给函数一张复印件，改了也不影响原件。传址则是把原件直接交出去。"},
+    {"speaker": "Lina", "expression": "neutral", "text": "在参数类型后面加个 & 号，就变成引用传递了。这小小的一个符号，能救你于无数 bug 之中！"},
+    {"speaker": "Lina", "expression": "happy", "text": "右边的代码演示了传值 swap 不工作、传引用 swap 正常的对比。试试运行看看差别！"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "模板的尽头，就是把'动作'本身当做零件插到机器上去。"},
+    {"speaker": "Lina", "expression": "happy", "text": "通过给模板传入不同的策略（也就是带有特定行为的类），你能像拼乐高积木一样，在代码不用重新写的情况下，硬生生拼集出一套没有性能损耗的各种奇妙组合哦！"}
+  ]
+}

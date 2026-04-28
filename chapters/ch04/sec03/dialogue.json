@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"const 成员函数就是跟编译器起誓：'我保证不改任何数据！'这样 const 对象才敢让你调用。不加 const 的函数，const 对象一律不理你~"},{"speaker":"Lina","expression":"happy","text":"mutable 是 const 世界里的特例——就算整个对象被冻住了，mutable 成员依然可以动。一般用在计数器、缓存这类辅助数据上。"}]}

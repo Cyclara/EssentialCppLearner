@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "happy", "text": "第五章终于来啦！真正的 C++ 大招——面向对象编程（OOP）上线！"},
+    {"speaker": "Lina", "expression": "neutral", "text": "简单来说，OOP 就是找共同点。比如猫和狗都是动物，我们就可以先造一个'动物'类，然后让猫和狗去'继承'它。这样呼吸、吃饭这些共同点就不用写两遍啦。"},
+    {"speaker": "Lina", "expression": "happy", "text": "右边的代码展示了继承最基础的玩法。子类一生下来，就自动会父类的技能，是不是很像'富二代'？马上试着运行一下吧！"}
+  ]
+}

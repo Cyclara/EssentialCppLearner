@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"static 成员变量是全班共用的公告板，不是个人笔记本。不管创建了几个对象，static 变量只有一份！"},{"speaker":"Lina","expression":"happy","text":"static 成员函数可以直接用 类名::函数名() 调用，不需要先创建对象。但它没有 this，所以不能碰非 static 的成员数据~"}]}

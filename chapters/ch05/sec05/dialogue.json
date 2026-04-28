@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "父类只负责'画大饼'（纯虚函数），具体的'烙大饼'就全靠派生类了！"},
+    {"speaker": "Lina", "expression": "happy", "text": "派生类的语法不仅要在名字后加上 ': public 父类'，别忘了在给自己的成员赋值之前，也要把长辈（基类）的成员通过初始化列表搞定。"},
+    {"speaker": "Lina", "expression": "neutral", "text": "强烈推荐加上 'override' 小尾巴！这样假如你不小心把 'speak' 拼成了 'speek'，编译器会立马提醒你：'父类没这个虚函数啊，你是不是手滑了？'"}
+  ]
+}

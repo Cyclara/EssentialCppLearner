@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "多态的奥义就是不要去管对象的具体身份。但是如果你非要去查它的家底，C++ 也是提供了名为 RTTI 的雷达工具的。"},
+    {"speaker": "Lina", "expression": "happy", "text": "最强雷达叫 dynamic_cast。你想猜这只动物是不是狗，直接把它塞给雷达。如果是，雷达就给你指明方向；如果不是，雷达就给你个空指针 nullptr 让你闪一边去。"},
+    {"speaker": "Lina", "expression": "happy", "text": "看！这就是面向对象编程的世界。类、继承、多态，全拿下了！快来跑跑代码试试看吧~🎉"}
+  ]
+}

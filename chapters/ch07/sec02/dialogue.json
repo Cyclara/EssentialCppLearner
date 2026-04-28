@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "happy", "text": "try 就是在危险区外拉一条警戒线。警戒线里面不管是深渊还是怪兽大招，只要一旦爆炸，都会被吸进 catch 那个黑洞里去！"},
+    {"speaker": "Lina", "expression": "neutral", "text": "注意千万别漏网哦。如果下面扔的是个数字 404，而你的网子却只抓字符串（string），那程序照样当场崩溃。终极偷赖神技就是写三个点 'catch (...)'，这可是一网打尽的绝对领域！"}
+  ]
+}

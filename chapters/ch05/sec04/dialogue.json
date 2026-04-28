@@ -1,0 +1,7 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "happy", "text": "终于来到这了！我们现在的秘密武器就是——虚函数（virtual）！"},
+    {"speaker": "Lina", "expression": "neutral", "text": "在基类函数前面加个 virtual，就相当于发了声明：这只是个代号，具体怎么做，让我的子类去决定吧！"},
+    {"speaker": "Lina", "expression": "happy", "text": "更狠的是加上 '= 0'。这叫纯虚函数，意思就是'这我绝对做不来，只有概念没有实体'。有纯虚函数的类就是抽象类，是不能用它造出实实在在的对象的哦！"}
+  ]
+}

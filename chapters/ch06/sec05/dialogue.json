@@ -1,0 +1,6 @@
+{
+  "dialogues": [
+    {"speaker": "Lina", "expression": "neutral", "text": "模板类必须搭配模板函数使用。因为 MyVector 本身就是一个变色龙，如果给它配的输出器（<<）只认识死板的 int，那不就全毁了吗？"},
+    {"speaker": "Lina", "expression": "happy", "text": "把 'template <typename T>' 这句话同时戴在类和函数头上，它们两个泛型双剑合璧，你就能直接用一行 cout 搞定复杂对象的打印啦！"}
+  ]
+}

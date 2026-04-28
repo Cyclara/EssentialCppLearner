@@ -1,0 +1,1 @@
+{"dialogues":[{"speaker":"Lina","expression":"neutral","text":"成员函数指针的语法确实有点劝退……但核心概念跟普通函数指针一样：用指针来选择调用哪个函数。初学阶段知道有这东西就行~"},{"speaker":"Lina","expression":"happy","text":"🎊 第四章全部完工！封装、构造函数、析构函数、const、this、static、friend、运算符重载——你已经掌握了 C++ class 的全套本领！"}]}

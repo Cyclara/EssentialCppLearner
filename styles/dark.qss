@@ -1,0 +1,281 @@
+/* ============================================================
+   Essential C++ 学习器 · Dark+ 主题
+   色板参考 VS Code Dark+，为长时间编程阅读优化
+   ============================================================ */
+
+/* ----------  基础排版 ---------- */
+* { outline: 0; }
+
+QMainWindow, QWidget, QDialog {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI";
+    font-size: 13px;
+}
+
+QToolTip {
+    background-color: #252526;
+    color: #d4d4d4;
+    border: 1px solid #555;
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+/* ----------  菜单栏 / 菜单 ---------- */
+QMenuBar {
+    background-color: #2d2d30;
+    color: #cccccc;
+    border-bottom: 1px solid #3e3e42;
+    padding: 2px;
+}
+QMenuBar::item {
+    padding: 5px 12px;
+    background: transparent;
+    border-radius: 3px;
+}
+QMenuBar::item:selected { background-color: #094771; color: white; }
+QMenuBar::item:pressed  { background-color: #1177bb; color: white; }
+
+QMenu {
+    background-color: #252526;
+    color: #cccccc;
+    border: 1px solid #3e3e42;
+    padding: 4px;
+}
+QMenu::item { padding: 6px 28px 6px 24px; border-radius: 3px; }
+QMenu::item:selected { background-color: #094771; color: white; }
+QMenu::item:disabled { color: #6e7681; }
+QMenu::separator { height: 1px; background: #3e3e42; margin: 4px 8px; }
+
+/* ----------  工具栏 ---------- */
+QToolBar {
+    background-color: #2d2d30;
+    border-bottom: 1px solid #3e3e42;
+    spacing: 2px;
+    padding: 4px;
+}
+QToolBar::separator {
+    background-color: #3e3e42;
+    width: 1px;
+    margin: 4px 6px;
+}
+QToolButton {
+    background-color: transparent;
+    color: #cccccc;
+    padding: 5px 12px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+}
+QToolButton:hover {
+    background-color: #3c3c3c;
+    border-color: #555;
+}
+QToolButton:pressed {
+    background-color: #1177bb;
+    color: white;
+    padding-top: 6px;
+    padding-bottom: 4px;
+}
+QToolButton:disabled { color: #6e7681; }
+
+/* ----------  状态栏 ---------- */
+QStatusBar {
+    background-color: #007acc;
+    color: white;
+    border: none;
+}
+QStatusBar QLabel { color: white; background: transparent; }
+QLabel#levelLabel { color: white; }
+
+QProgressBar {
+    border: 1px solid #0062a3;
+    border-radius: 4px;
+    text-align: center;
+    color: white;
+    background-color: #005a9e;
+}
+QProgressBar::chunk {
+    background-color: #fca311;
+    border-radius: 3px;
+}
+
+/* ----------  分隔条 ---------- */
+QSplitter::handle { background-color: #1e1e1e; }
+QSplitter::handle:horizontal { width: 2px; }
+QSplitter::handle:vertical   { height: 2px; }
+QSplitter::handle:hover { background-color: #007acc; }
+
+/* ----------  面板标题（"章节导航"、"终端输出"） ---------- */
+QLabel#paneTitle {
+    background-color: #2d2d30;
+    color: #cccccc;
+    padding: 6px 10px;
+    font-weight: bold;
+    border-bottom: 1px solid #3e3e42;
+}
+
+/* ----------  章节树 ---------- */
+QTreeView#chapterTree {
+    background-color: #252526;
+    color: #cccccc;
+    border: none;
+    padding: 4px;
+    show-decoration-selected: 1;
+}
+QTreeView#chapterTree::item {
+    padding: 6px 4px;
+    border-radius: 3px;
+}
+QTreeView#chapterTree::item:hover    { background-color: #2a2d2e; }
+QTreeView#chapterTree::item:selected { background-color: #094771; color: white; }
+
+/* ----------  正文区（章节讲解） ---------- */
+QTextEdit#contentView {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border: none;
+    padding: 16px 24px;
+    selection-background-color: #264f78;
+    selection-color: #ffffff;
+}
+
+/* ----------  AVG 对话框 ---------- */
+QFrame#avgBox {
+    background-color: #252526;
+    border-top: 2px solid #007acc;
+    border-radius: 0px;
+}
+QLabel#avgSpeaker { color: #4ec9b0; font-size: 14px; font-weight: bold; }
+QLabel#avgText    { color: #d4d4d4; font-size: 14px; line-height: 1.6; }
+
+/* ----------  文档模式条 ---------- */
+QFrame#modeBar { border-bottom: 1px solid #3e3e42; }
+QFrame#modeBar[mode="chapter"] { background-color: #2a3340; }
+QFrame#modeBar[mode="file"]    { background-color: #2d2d30; }
+QLabel#modeBarIcon  { color: #d4d4d4; font-size: 14px; background: transparent; }
+QLabel#modeBarTitle { color: #d4d4d4; font-size: 13px; font-weight: bold; background: transparent; }
+QLabel#modeBarDirty { color: #fca311; font-size: 16px; background: transparent; }
+QLabel#modeBarHint  { color: #8b949e; font-size: 11px; background: transparent; }
+
+/* ----------  代码编辑器 ---------- */
+QPlainTextEdit#codeEditor {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border: none;
+    padding: 8px;
+    selection-background-color: #264f78;
+    selection-color: #ffffff;
+}
+
+/* ----------  终端 ---------- */
+QPlainTextEdit#terminalOutput {
+    background-color: #0c0c0c;
+    color: #cccccc;
+    border: none;
+    padding: 8px;
+    selection-background-color: #264f78;
+    selection-color: #ffffff;
+}
+QLineEdit {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border: 1px solid #3e3e42;
+    padding: 6px 8px;
+    border-radius: 3px;
+    selection-background-color: #264f78;
+    selection-color: #ffffff;
+}
+QLineEdit:focus { border-color: #007acc; }
+QLineEdit:disabled { color: #6e7681; background-color: #252526; }
+
+/* ----------  错误翻译面板 ---------- */
+QLabel#errorPanelTitle {
+    color: #cccccc;
+    font-weight: bold;
+    padding: 3px 6px;
+}
+QFrame#errorItem {
+    background-color: #2d2d30;
+    border-radius: 4px;
+    border: 1px solid #3e3e42;
+    margin: 2px 4px;
+}
+QLabel#errorItemHeader { color: #ff6b6b; font-weight: bold; }
+QLabel#errorItemHint   { color: #d4d4d4; }
+QLabel#errorItemFix    { color: #4ec9b0; }
+QPushButton#gotoLineBtn {
+    background-color: #094771;
+    color: white;
+    padding: 3px 10px;
+    border: none;
+    border-radius: 3px;
+}
+QPushButton#gotoLineBtn:hover   { background-color: #1177bb; }
+QPushButton#gotoLineBtn:pressed { background-color: #0a5384; }
+
+/* ----------  滚动条 ---------- */
+QScrollBar:vertical {
+    background: #1e1e1e;
+    width: 12px;
+    margin: 0;
+}
+QScrollBar::handle:vertical {
+    background: #3e3e42;
+    min-height: 24px;
+    border-radius: 3px;
+    margin: 2px;
+}
+QScrollBar::handle:vertical:hover   { background: #555; }
+QScrollBar::handle:vertical:pressed { background: #707070; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }
+
+QScrollBar:horizontal {
+    background: #1e1e1e;
+    height: 12px;
+    margin: 0;
+}
+QScrollBar::handle:horizontal {
+    background: #3e3e42;
+    min-width: 24px;
+    border-radius: 3px;
+    margin: 2px;
+}
+QScrollBar::handle:horizontal:hover   { background: #555; }
+QScrollBar::handle:horizontal:pressed { background: #707070; }
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0; }
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal { background: transparent; }
+
+/* ----------  按钮（通用） ---------- */
+QPushButton {
+    background-color: #3c3c3c;
+    color: #d4d4d4;
+    border: 1px solid #555;
+    padding: 6px 16px;
+    border-radius: 3px;
+    min-width: 72px;
+}
+QPushButton:hover   { background-color: #505050; border-color: #6b6b6b; }
+QPushButton:pressed { background-color: #1177bb; color: white; border-color: #1177bb; }
+QPushButton:default {
+    background-color: #0e639c;
+    border-color: #1177bb;
+    color: white;
+}
+QPushButton:default:hover { background-color: #1177bb; }
+
+/* ----------  对话框（QMessageBox、QFileDialog） ---------- */
+QMessageBox, QFileDialog, QInputDialog {
+    background-color: #252526;
+}
+QMessageBox QLabel, QFileDialog QLabel, QInputDialog QLabel { color: #d4d4d4; }
+
+/* ----------  Toast 通知 ---------- */
+QFrame#toast {
+    background-color: #252526;
+    border: 1px solid #4ec9b0;
+    border-radius: 6px;
+}
+QLabel#toastIcon  { color: #fca311; font-size: 22px; background: transparent; }
+QLabel#toastTitle { color: #4ec9b0; font-size: 13px; font-weight: bold; background: transparent; }
+QLabel#toastText  { color: #d4d4d4; font-size: 12px; background: transparent; }
